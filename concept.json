@@ -1,0 +1,7 @@
+{
+  "name": "DischargeDock",
+  "slug": "dischargedock",
+  "category": "Healthtech \u00d7 Care coordination",
+  "tagline": "Make hospital-to-home recovery a coordinated workflow\u2014not a paper handoff.",
+  "description": "A multilingual recovery orchestration layer that turns discharge instructions into patient tasks, caregiver coordination and explainable clinical escalation."
+}
